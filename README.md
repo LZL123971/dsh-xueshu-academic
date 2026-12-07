@@ -4,13 +4,16 @@ DeepSeek Harness 的本地学术预设。学生从已有题目或专业方向开
 
 ## 安装与使用
 
-适用于支持插件包和自定义 Agent 预设的 Harness 0.2.2-rc.5。桌面客户端可在「插件 → 添加插件」输入 GitHub Release 的 `.tgz` 下载地址，或选择本机已经下载的包。命令行安装时，桌面客户端使用 `desktop` profile，Web 客户端使用 `web` profile。
+兼容基线为支持插件包和自定义 Agent 预设的 Harness 0.2.2-rc.5。
+
+- **桌面版**在「插件 → 添加插件」输入 `dsh-xueshu-academic@0.1.4`，或选择本机的 `.tgz`。使用支持国内 npm 镜像的社区市场时，开启「国内镜像」后按包名搜索。
+- **Web 版**可在命令行安装。以下命令单次使用国内 npm 镜像。
 
 ```powershell
-dsh plugin --profile desktop add 'https://github.com/LZL123971/dsh-xueshu-academic/releases/download/v0.1.3/dsh-xueshu-academic-0.1.3.tgz'
+dsh plugin --profile web add dsh-xueshu-academic@0.1.4 --registry=https://registry.npmmirror.com
 ```
 
-也可把链接换成 `file:` 开头的本机包路径。
+也可在桌面版的「添加插件」粘贴 GitHub 发行版的 `.tgz` 下载地址。[GitHub 发行版](https://github.com/LZL123971/dsh-xueshu-academic/releases)
 
 启用包后，在新建会话时选择 **学术模式**，工作目录选允许保存论文的目录。可沿用自己的 Flash 模型连接和推理设置。原有下一条消息预测插件仍可提供 Tab 建议。Tab 填入草稿后，按回车才发出消息。
 
@@ -39,4 +42,4 @@ dsh plugin --profile desktop add 'https://github.com/LZL123971/dsh-xueshu-academ
 ./academic-plugin/build.ps1
 ```
 
-发布时为 `package.json` 的版本创建对应 GitHub Release，并上传 `.tgz`。Harness 也支持通过「自定义插件索引」订阅公开的 HTTPS 索引文件，适合管理一组插件。 [Harness 自定义插件索引](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/plugin-market.md)
+用 `npm publish` 发布已验证的 `.tgz`。Harness 也支持通过「自定义插件索引」订阅公开的 HTTPS 索引文件，适合管理一组插件。 [Harness 自定义插件索引](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/plugin-market.md)

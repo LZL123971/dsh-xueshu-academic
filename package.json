@@ -1,7 +1,9 @@
 {
   "name": "dsh-xueshu-academic",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "学术模式，拟提纲，检索期刊，按节审稿并写入 Word",
+  "repository": {"type": "git", "url": "git+https://github.com/LZL123971/dsh-xueshu-academic.git"},
+  "homepage": "https://github.com/LZL123971/dsh-xueshu-academic#readme",
   "keywords": ["dsh-plugin", "deepseek-harness", "academic", "literature-search"],
   "type": "module",
   "main": "./index.js",
